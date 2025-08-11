@@ -1,0 +1,30 @@
+# R and RStudio files
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+.Rprofile
+
+# Quarto output files
+*_files/
+*.html
+*.pdf
+*.docx
+*.pptx
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Log files
+*.log

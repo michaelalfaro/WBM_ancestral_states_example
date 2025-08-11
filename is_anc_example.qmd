@@ -1,0 +1,77 @@
+---
+title: "Worked Example for Wrapped Contrasts"
+format: 
+  pdf:
+    documentclass: article
+    geometry: margin=1in
+    fontsize: 11pt
+    include-in-header:
+      text: |
+        \usepackage{graphicx}
+        \usepackage{float}
+  html: default
+---
+
+![ ](ANC_example_highres.png){width="80%" fig-align="center"}
+
+# 
+
+Here, we provide a worked example to illustrate how the algorithm for wrapped independent contrasts calculates an ancestral state. We consider a simple phylogeny with two descendant taxa, *i* and *j*, whose branches leading to their common ancestor, *k*, both have a length of 1.0 ($v_i = v_j = 1.0$). The trait space is bounded between 0 and 1. We consider two cases: one where the shortest distance evolutinary distance does not imply a boundary corssing and a second where it does.
+
+## Case 1: Non-Wrapping Scenario
+
+In this case, the tip values are close to each other in the center of the trait space.
+
+-   Tip value $X_i = 0.4$
+-   Tip value $X_j = 0.6$
+
+**1. Calculate the standard ancestral node value (**$X_k$):
+
+Using Equation 1, we calculate the standard weighted average.
+
+$X_k = ((1/1.0) \times 0.4 + (1/1.0) \times 0.6) / (1/1.0 + 1/1.0) = 0.5$
+
+**2. Calculate the wrapped ancestral node value (**$X_{k_{\text{wrapped}}}$):
+
+First, we find the distances from the boundaries using Equations 2 and 3.
+
+$X_{\text{lower}} = \min(0.4, 0.6) - 0 = 0.4$
+
+$X_{\text{upper}} = 1 - \max(0.4, 0.6) = 0.4$
+
+Then, we use these values in Equation 4.
+
+$X_{k_{\text{wrapped}}} = ((1/1.0) \times 0.4 - (1/1.0) \times 0.4) / (1/1.0 + 1/1.0) = 0.0$
+
+**3. Compare total evolutionary distances:**
+
+-   **Path 1 (Standard):** The total distance from the standard ancestor (0.5) to the tips is $|0.5 - 0.4| + |0.5 - 0.6| = 0.1 + 0.1 = \textbf{0.2}$.
+-   **Path 2 (Wrapped):** The total distance from the wrapped ancestor (0.0) to the tips is $|0.0 - 0.4| + |1.0 - 0.6| = 0.4 + 0.4 = \textbf{0.8}$.
+
+In this case the standard distance is preferred and the standard ancestor is assigned.
+
+## Case 2: Wrapping Scenario
+
+Here, the tip values are far apart on a linear scale but close in wrapped space.
+
+-   Tip value $X_i = 0.1$
+-   Tip value $X_j = 0.9$
+
+**1. Calculate the standard ancestral node value (**$X_k$):
+
+$X_k = ((1/1.0) \times 0.1 + (1/1.0) \times 0.9) / (1/1.0 + 1/1.0) = 0.5$
+
+**2. Calculate the wrapped ancestral node value (**$X_{k_{\text{wrapped}}}$):
+
+$X_{\text{lower}} = \min(0.1, 0.9) - 0 = 0.1$
+
+$X_{\text{upper}} = 1 - \max(0.1, 0.9) = 0.1$
+
+$X_{k_{\text{wrapped}}} = ((1/1.0) \times 0.1 - (1/1.0) \times 0.1) / (1/1.0 + 1/1.0) = 0.0$
+
+**3. Compare total evolutionary distances:**
+
+-   **Path 1 (Standard):** The total distance from the standard ancestor (0.5) to the tips is $|0.5 - 0.1| + |0.5 - 0.9| = 0.4 + 0.4 = \textbf{0.8}$.
+-   **Path 2 (Wrapped):** The total distance from the wrapped ancestor (0.0) to the tips is $|0.0 - 0.1| + |1.0 - 0.9| = 0.1 + 0.1 = \textbf{0.2}$.
+
+In this case the wrapped path is much shorter (0.2 vs. 0.8) and the wrapped ancestor state is assigned.

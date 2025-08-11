@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 650 650">
+  <!-- Generator: Adobe Illustrator 29.7.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 8)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6 {
+        fill: none;
+      }
+
+      .st7 {
+        font-size: 14px;
+      }
+
+      .st7, .st8, .st9, .st10, .st11 {
+        font-family: Helvetica, Helvetica;
+      }
+
+      .st12, .st8, .st13, .st9, .st14, .st15, .st11 {
+        isolation: isolate;
+      }
+
+      .st12, .st16, .st14, .st15, .st17 {
+        font-family: Helvetica-Bold, Helvetica;
+        font-weight: 700;
+      }
+
+      .st12, .st16, .st14, .st17 {
+        font-size: 8px;
+      }
+
+      .st12, .st18, .st17 {
+        fill: #b3b3b3;
+      }
+
+      .st1 {
+        stroke-dasharray: 5 3;
+      }
+
+      .st1, .st2 {
+        stroke: #b3b3b3;
+      }
+
+      .st1, .st2, .st19, .st3, .st6 {
+        stroke-miterlimit: 10;
+      }
+
+      .st1, .st4 {
+        stroke-width: 2px;
+      }
+
+      .st20, .st16, .st14 {
+        fill: #231f20;
+      }
+
+      .st21 {
+        fill: #9ca3af;
+      }
+
+      .st22 {
+        fill: #3b82f6;
+      }
+
+      .st8 {
+        font-size: 10px;
+      }
+
+      .st8, .st9 {
+        fill: #64748b;
+      }
+
+      .st9, .st10, .st11 {
+        font-size: 12px;
+      }
+
+      .st19 {
+        fill: #fff;
+      }
+
+      .st19, .st3, .st6 {
+        stroke: #000;
+      }
+
+      .st23, .st10, .st11 {
+        fill: red;
+      }
+
+      .st15 {
+        font-size: 18px;
+      }
+
+      .st4 {
+        stroke: #9ca3af;
+      }
+
+      .st5 {
+        stroke: #cbd5e1;
+      }
+
+      .st6 {
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <text class="st15" transform="translate(224.54 25)"><tspan x="0" y="0">Case 1: Non-Wrapping</tspan></text>
+  <line class="st4" x1="75" y1="100" x2="575" y2="100"/>
+  <g>
+    <line class="st5" x1="75" y1="95" x2="75" y2="105"/>
+    <line class="st5" x1="125" y1="95" x2="125" y2="105"/>
+    <line class="st5" x1="175" y1="95" x2="175" y2="105"/>
+    <line class="st5" x1="225" y1="95" x2="225" y2="105"/>
+    <line class="st5" x1="275" y1="95" x2="275" y2="105"/>
+    <line class="st5" x1="325" y1="95" x2="325" y2="105"/>
+    <line class="st5" x1="375" y1="95" x2="375" y2="105"/>
+    <line class="st5" x1="425" y1="95" x2="425" y2="105"/>
+    <line class="st5" x1="475" y1="95" x2="475" y2="105"/>
+    <line class="st5" x1="525" y1="95" x2="525" y2="105"/>
+    <line class="st5" x1="575" y1="95" x2="575" y2="105"/>
+  </g>
+  <g>
+    <text class="st9" transform="translate(66.66 120)"><tspan x="0" y="0">0.0</tspan></text>
+    <text class="st9" transform="translate(316.66 120)"><tspan x="0" y="0">0.5</tspan></text>
+    <text class="st9" transform="translate(566.66 120)"><tspan x="0" y="0">1.0</tspan></text>
+  </g>
+  <path class="st0" d=""/>
+  <path class="st22" d="M375,80" marker-end="url(#arrow-blue)" marker-start="url(#arrow-blue)"/>
+  <path class="st0" d=""/>
+  <path class="st21" d="M65.4,129l12,6-12,6v-12Z"/>
+  <path class="st21" d="M75,135" marker-end="url(#arrow-gray)"/>
+  <path class="st0" d=""/>
+  <path class="st21" d="M375,135" marker-end="url(#arrow-gray)"/>
+  <circle class="st23" cx="275" cy="100" r="6"/>
+  <text class="st11" transform="translate(255.8 124.55)"><tspan x="0" y="0">X</tspan></text>
+  <text class="st10" transform="translate(263.8 128.55) scale(.58)"><tspan x="0" y="0">i</tspan></text>
+  <text class="st10" transform="translate(265.36 124.55)"><tspan x="0" y="0" xml:space="preserve"> (0.4)</tspan></text>
+  <circle class="st23" cx="375" cy="100" r="6"/>
+  <text class="st11" transform="translate(355.8 124.55)"><tspan x="0" y="0">X</tspan></text>
+  <text class="st10" transform="translate(363.81 128.55) scale(.58)"><tspan x="0" y="0">j</tspan></text>
+  <text class="st10" transform="translate(365.36 124.55)"><tspan x="0" y="0" xml:space="preserve"> (0.6)</tspan></text>
+  <circle class="st20" cx="325" cy="100" r="3"/>
+  <text class="st14" transform="translate(227.3 84.02)"><tspan x="0" y="0">standard ancestor</tspan></text>
+  <g class="st13">
+    <text/>
+    <text class="st7" transform="translate(207.65 155.47)"><tspan x="0" y="0">unwrapped distance = 2 * (0.1) = 0.2</tspan></text>
+  </g>
+  <g>
+    <path class="st0" d=""/>
+    <path class="st0" d=""/>
+    <path class="st0" d=""/>
+  </g>
+  <g>
+    <path class="st0" d=""/>
+    <path class="st0" d=""/>
+    <path class="st0" d=""/>
+  </g>
+  <path class="st19" d="M267.8,74"/>
+  <g>
+    <line class="st6" x1="276.42" y1="66" x2="318.66" y2="66"/>
+    <rect x="275.82" y="62.1" width="1.2" height="7.8"/>
+    <polygon points="315.29 70.44 317.18 66 315.29 61.56 325.82 66 315.29 70.44"/>
+  </g>
+  <line class="st6" x1="430" y1="-50" x2="626.29" y2="-50"/>
+  <text class="st8" transform="translate(294.24 61.62)"><tspan x="0" y="0">0.1</tspan></text>
+  <line class="st3" x1="298.2" y1="82.5" x2="319.07" y2="94"/>
+  <circle class="st18" cx="75" cy="99.8" r="3"/>
+  <text class="st12" transform="translate(88.99 88.25)"><tspan x="0" y="0">wrapped ancestor</tspan></text>
+  <line class="st2" x1="79.82" y1="94" x2="87.84" y2="85.75"/>
+  <g>
+    <line class="st18" x1="75" y1="40.48" x2="277.2" y2="42.05"/>
+    <g>
+      <line class="st1" x1="79.78" y1="40.52" x2="276.8" y2="42.05"/>
+      <polygon class="st18" points="82 43.5 80.76 40.52 82.05 37.57 75 40.48 82 43.5"/>
+      <rect class="st18" x="274.2" y="41.65" width="5.2" height=".8" transform="translate(232.6 318.51) rotate(-89.55)"/>
+    </g>
+  </g>
+  <text class="st8" transform="translate(164.85 37.23)"><tspan x="0" y="0">0.4</tspan></text>
+  <text class="st14" transform="translate(284.97 74)"><tspan x="0" y="0">d</tspan></text>
+  <text class="st16" transform="translate(289.86 76.66) scale(.58)"><tspan x="0" y="0">standard</tspan></text>
+  <text class="st12" transform="translate(158.94 51.76)"><tspan x="0" y="0">d</tspan></text>
+  <text class="st17" transform="translate(163.83 54.42) scale(.58)"><tspan x="0" y="0">wrapped</tspan></text>
+  <text class="st7" transform="translate(208.5 177.65)"><tspan x="0" y="0">wrapped distance = 2 * (0.4) = 0.8</tspan></text>
+  <text class="st15" transform="translate(242.53 246.05)"><tspan x="0" y="0">Case 2: Wrapping </tspan></text>
+  <line class="st4" x1="79.8" y1="321.05" x2="579.8" y2="321.05"/>
+  <g>
+    <line class="st5" x1="79.8" y1="316.05" x2="79.8" y2="326.05"/>
+    <line class="st5" x1="129.8" y1="316.05" x2="129.8" y2="326.05"/>
+    <line class="st5" x1="179.8" y1="316.05" x2="179.8" y2="326.05"/>
+    <line class="st5" x1="229.8" y1="316.05" x2="229.8" y2="326.05"/>
+    <line class="st5" x1="279.8" y1="316.05" x2="279.8" y2="326.05"/>
+    <line class="st5" x1="329.8" y1="316.05" x2="329.8" y2="326.05"/>
+    <line class="st5" x1="379.8" y1="316.05" x2="379.8" y2="326.05"/>
+    <line class="st5" x1="429.8" y1="316.05" x2="429.8" y2="326.05"/>
+    <line class="st5" x1="479.8" y1="316.05" x2="479.8" y2="326.05"/>
+    <line class="st5" x1="529.8" y1="316.05" x2="529.8" y2="326.05"/>
+    <line class="st5" x1="579.8" y1="316.05" x2="579.8" y2="326.05"/>
+  </g>
+  <g>
+    <text class="st9" transform="translate(71.46 341.05)"><tspan x="0" y="0">0.0</tspan></text>
+    <text class="st9" transform="translate(321.46 341.05)"><tspan x="0" y="0">0.5</tspan></text>
+    <text class="st9" transform="translate(571.46 341.05)"><tspan x="0" y="0">1.0</tspan></text>
+  </g>
+  <path class="st22" d="M379.8,301.05" marker-end="url(#arrow-blue)" marker-start="url(#arrow-blue)"/>
+  <path class="st21" d="M70.2,350.05l12,6-12,6v-12Z"/>
+  <path class="st21" d="M79.8,356.05" marker-end="url(#arrow-gray)"/>
+  <path class="st21" d="M379.8,356.05" marker-end="url(#arrow-gray)"/>
+  <circle class="st20" cx="329.8" cy="321.05" r="3"/>
+  <text class="st14" transform="translate(232.35 313.39)"><tspan x="0" y="0">standard ancestor</tspan></text>
+  <g class="st13">
+    <text/>
+    <text class="st7" transform="translate(207.65 376.52)"><tspan x="0" y="0">unwrapped distance = 2 * (0.4) = 0.8</tspan></text>
+  </g>
+  <path class="st19" d="M272.6,295.05"/>
+  <g>
+    <line class="st6" x1="130.5" y1="287.05" x2="323.47" y2="287.04"/>
+    <rect x="129.9" y="283.15" width="1.2" height="7.8"/>
+    <polygon points="320.1 291.49 321.99 287.04 320.1 282.6 330.64 287.04 320.1 291.49"/>
+  </g>
+  <line class="st3" x1="306.11" y1="310.26" x2="323.87" y2="315.05"/>
+  <circle class="st18" cx="79.8" cy="320.85" r="3"/>
+  <text class="st12" transform="translate(93.79 309.3)"><tspan x="0" y="0">wrapped ancestor</tspan></text>
+  <line class="st2" x1="84.62" y1="315.05" x2="92.64" y2="306.8"/>
+  <g>
+    <line class="st18" x1="79.8" y1="261.53" x2="128" y2="261.53"/>
+    <g>
+      <line class="st1" x1="84.58" y1="261.53" x2="127.6" y2="261.53"/>
+      <polygon class="st18" points="86.82 264.49 85.56 261.53 86.82 258.57 79.8 261.53 86.82 264.49"/>
+      <rect class="st18" x="127.2" y="258.93" width=".8" height="5.2"/>
+    </g>
+  </g>
+  <text class="st8" transform="translate(99.89 251.27)"><tspan x="0" y="0">0.1</tspan></text>
+  <text class="st14" transform="translate(205.45 296.03)"><tspan x="0" y="0">d</tspan></text>
+  <text class="st16" transform="translate(210.33 298.69) scale(.58)"><tspan x="0" y="0">standard</tspan></text>
+  <text class="st12" transform="translate(92.64 270.15)"><tspan x="0" y="0">d</tspan></text>
+  <text class="st17" transform="translate(97.52 272.82) scale(.58)"><tspan x="0" y="0">wrapped</tspan></text>
+  <text class="st7" transform="translate(213.3 398.7)"><tspan x="0" y="0">wrapped distance = 2 * (0.1) = 0.2</tspan></text>
+  <circle class="st23" cx="529.64" cy="322.05" r="6"/>
+  <text class="st11" transform="translate(111.54 344.54)"><tspan x="0" y="0">X₁ (0.1)</tspan></text>
+  <circle class="st23" cx="128" cy="319.39" r="6"/>
+  <text class="st11" transform="translate(509.84 341.28)"><tspan x="0" y="0">X</tspan></text>
+  <text class="st10" transform="translate(517.84 345.27) scale(.58)"><tspan x="0" y="0">j</tspan></text>
+  <text class="st10" transform="translate(519.39 341.28)"><tspan x="0" y="0" xml:space="preserve"> (0.9)</tspan></text>
+  <text/>
+  <text class="st8" transform="translate(212.77 280.18)"><tspan x="0" y="0">0.4</tspan></text>
+</svg>
