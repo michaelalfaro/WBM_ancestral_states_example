@@ -8,7 +8,7 @@
 # Quarto output files
 *_files/
 *.html
-*.pdf
+is_anc_example.pdf
 *.docx
 *.pptx
 
